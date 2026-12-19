@@ -4,13 +4,7 @@ import { ChevronsDown } from "lucide-react";
 export default function Hero({ t, lang }) {
   return (
     <header>
-      <img className="art" src={image(i.images.stationery)} alt="" />
-      <img
-        className="portrait"
-        src={image(i.images.hero)}
-        fetchPriority="high"
-        alt={i.images.heroAlt}
-      />
+      <img className="art" src={image(i.images.stationery)} fetchPriority="high" alt="" />
       {[5, 91, 15, 85, 61].map((left, j) => (
         <i key={j} style={{ left: left + "%", animationDelay: -j * 3 + "s" }} />
       ))}
