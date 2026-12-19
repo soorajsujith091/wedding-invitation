@@ -1,0 +1,340 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+  scroll-behavior: smooth;
+}
+.back {
+  position: fixed;
+  inset: -40px;
+  background-size: cover;
+  background-position: center 83%;
+  filter: blur(21px) brightness(0.63) saturate(0.65);
+}
+main {
+  container-type: inline-size;
+  font-size: 20px;
+  line-height: 1.4;
+  background: linear-gradient(#fbf3e4 70%, #f5e6c8);
+}
+main:after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.055;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Cpath fill='%23000' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E")
+    repeat;
+  background-size: 160px;
+}
+header {
+  height: max(100svh, 158cqw);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  color: #404622;
+  line-height: 1;
+}
+.art,
+header:before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  animation: zoom 16s ease-in-out infinite alternate;
+}
+header:before {
+  content: "";
+  background: linear-gradient(transparent 72%, #230e004d);
+  z-index: -1;
+  animation: none;
+}
+nav {
+  position: absolute;
+  inset: 15px 14px auto;
+  display: flex;
+  justify-content: space-between;
+  z-index: 3;
+}
+nav button,
+.down,
+.music {
+  @apply rounded-full shadow-md flex items-center justify-center;
+  background: #fff7e5eb;
+  color: #56592d;
+  height: 38px;
+  min-width: 38px;
+  font:
+    600 13px "Noto Serif Malayalam",
+    serif;
+}
+nav button:first-child {
+  padding: 0 13px;
+}
+.music {
+  position: fixed;
+  bottom: 22px;
+  right: 16px;
+  z-index: 5;
+}
+.music[aria-pressed="true"] {
+  @apply bg-olive text-white;
+}
+header :is(.om, .save, .tag, h1 span, .when) {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  transform: translateY(-50%);
+}
+.om {
+  top: 10%;
+  color: #af741b;
+  font: 8cqw serif;
+}
+.save {
+  top: 17%;
+  font-size: 11.6cqw;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+.tag {
+  top: 22%;
+  font-size: 4.6cqw;
+  letter-spacing: 0.08em;
+}
+h1 {
+  font-size: 12.4cqw;
+  -webkit-text-stroke: 0.22px;
+}
+h1 span:first-child {
+  top: 30.5%;
+}
+.join {
+  top: 36.6%;
+  font: 7.7cqw/1 "Cormorant Garamond";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #966821;
+}
+.join:before,
+.join:after {
+  content: "";
+  width: 17%;
+  height: 1px;
+  background: #b8923a;
+}
+h1 span:last-child {
+  top: 43.6%;
+}
+.when {
+  top: 53%;
+  font-size: 6.4cqw;
+  letter-spacing: 0.07em;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.lotus {
+  width: 49%;
+  margin: auto;
+}
+.when .lotus {
+  margin-bottom: 1.6cqw;
+}
+.down {
+  position: absolute;
+  bottom: 6%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #30190060;
+  color: white;
+  border: 1px solid #fffb;
+}
+.edge {
+  position: absolute;
+  bottom: -1px;
+  width: 100%;
+  height: 9cqw;
+  fill: #fbf3e4;
+}
+.edge.top {
+  top: -1px;
+  transform: rotate(180deg);
+}
+h2 {
+  @apply text-maroon font-semibold;
+  font-size: 6.8cqw;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.script {
+  @apply font-script font-normal mb-3;
+  font-size: 10.5cqw;
+}
+.day {
+  @apply flex items-center justify-center gap-4 text-olive;
+  font-size: 13cqw;
+}
+.day span {
+  font-size: 4cqw;
+  width: 30%;
+  padding: 6px 0;
+  border-block: 1px solid #b8923a;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.pill {
+  @apply inline-flex justify-center items-center gap-2 text-white bg-olive rounded-full px-7 py-3 font-semibold;
+  letter-spacing: 0.04em;
+  font-size: 16px;
+}
+.pill[aria-disabled="true"] {
+  opacity: 0.68;
+}
+.arch {
+  border-radius: 50% 50% 6px 6px;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+}
+dialog {
+  background: transparent;
+  color: white;
+  width: 100%;
+  margin: auto;
+}
+dialog::backdrop {
+  background: #1d140df2;
+}
+dialog button {
+  padding: 14px;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+main[lang="ml"] {
+  font-size: 3.6cqw;
+  line-height: 1.9;
+}
+[lang="ml"] :is(.save, h2) {
+  font: 500 5.6cqw/1.6 "Noto Serif Malayalam";
+  letter-spacing: 0;
+}
+[lang="ml"] :is(.tag, .when, .day span, .pill) {
+  font-size: 3.6cqw;
+  letter-spacing: 0;
+}
+[lang="ml"] #count .grid {
+  font-size: 2.8cqw;
+}
+i {
+  position: absolute;
+  top: -3%;
+  width: 8px;
+  height: 13px;
+  border-radius: 90% 10%;
+  background: #e9a0a8;
+  opacity: 0.55;
+  animation: fall 14s linear infinite;
+}
+@keyframes zoom {
+  to {
+    transform: scale(1.035);
+  }
+}
+@keyframes fall {
+  to {
+    transform: translate(30px, 110svh) rotate(560deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation: none !important;
+  }
+}
+.arch {
+  width: 100%;
+}
+h1 {
+  position: absolute;
+  inset: 0;
+  font-size: 10.25cqw;
+  pointer-events: none;
+}
+h1 span:last-child {
+  font-size: 11.5cqw;
+}
+.when {
+  font-size: 5.3cqw;
+  top: 52%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  header :is(.om, .save, .tag, h1 span, .when) {
+    animation: arrive 850ms cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 0s)
+      backwards;
+  }
+  .save {
+    --delay: 0.09s;
+  }
+  .tag {
+    --delay: 0.17s;
+  }
+  h1 span:first-child {
+    --delay: 0.28s;
+  }
+  .join {
+    --delay: 0.39s;
+  }
+  h1 span:last-child {
+    --delay: 0.5s;
+  }
+  .when {
+    --delay: 0.63s;
+  }
+  .down svg {
+    animation: hint 2.6s ease-in-out infinite;
+  }
+  dialog[open]::backdrop {
+    animation: soften 0.3s ease-out;
+  }
+  dialog[open] img {
+    animation: focus-photo 0.38s ease-out;
+  }
+  button,
+  .pill,
+  .down {
+    transition: scale 0.22s ease-out;
+  }
+  button:active,
+  .pill[href]:active,
+  .down:active {
+    scale: 0.96;
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+  }
+}
+@keyframes hint {
+  50% {
+    translate: 0 4px;
+  }
+}
+@keyframes soften {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes focus-photo {
+  from {
+    opacity: 0;
+    scale: 0.975;
+  }
+}
