@@ -8,7 +8,7 @@ Edit **src/data/invitation.js**. The first event drives the countdown and hero. 
 
 - Fill contact.whatsapp and contact.phone with international numbers including country code. Empty values disable the respective links. These numbers will be public.
 - Update text.en and text.ml for the invitation and labels. Event location and time strings are shared. Add objects such as `{time:'6 AM',label:'Arrival',icon:'♡'}` to timeline to show it.
-- Replace the generated watercolor placeholders in src/assets/images with WebP files. Keep filenames or edit images in the data file, including matching alts. Use a tall portrait with a light, quiet upper half for the hero. Flowers, lamps and temple are part of that artwork. Square images work well elsewhere. The photo break reuses the third image by default.
+- The portrait in src/assets/images is shared by the hero, preview, photo break and gallery. Update images in the data file for new photos. The stationery image supplies the floral header.
 - To enable the optional audio control, put a licensed track at public/music.mp3 and restart or rebuild. Music starts off.
 - Set VITE_SITE_URL to your public HTTPS origin in the host's environment settings and rebuild for an absolute social preview image URL. The build copies the hero to preview.webp.
 

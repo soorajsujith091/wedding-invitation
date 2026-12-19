@@ -43,7 +43,13 @@ export function Gallery({ t }) {
   return (
     <div className="p-7 my-7">
       <h2 className="script">{t.gallery}</h2>
-      <div className="grid grid-cols-2 gap-4 mt-5">
+      <div
+        className={
+          photos.length === 1
+            ? "grid max-w-xs mx-auto mt-5"
+            : "grid grid-cols-2 gap-4 mt-5"
+        }
+      >
         {photos.map((file, j) => (
           <motion.button
             initial={reduced ? false : { opacity: 0, y: 16 }}
@@ -71,6 +77,7 @@ export function Gallery({ t }) {
       </div>
       <dialog
         ref={dialog}
+        className={photos.length === 1 ? "single" : ""}
         aria-label={t.gallery}
         onKeyDown={(e) => {
           if (e.key === "ArrowRight") move(1);

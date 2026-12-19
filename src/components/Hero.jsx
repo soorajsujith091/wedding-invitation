@@ -4,8 +4,9 @@ import { ChevronsDown } from "lucide-react";
 export default function Hero({ t, lang }) {
   return (
     <header>
+      <img className="art" src={image(i.images.stationery)} alt="" />
       <img
-        className="art"
+        className="portrait"
         src={image(i.images.hero)}
         fetchPriority="high"
         alt={i.images.heroAlt}
