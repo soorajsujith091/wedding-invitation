@@ -28,10 +28,10 @@ export const invitation = {
       dateDisplay: "1-02-2027",
       weekday: "Monday",
       time: "6:00 PM onwards",
-      venue: "Sahana Auditorium",
-      address: "Melechovva",
+      venue: "NNS Auditorium.",
+      address: "Thayyil - Marakkarkandy Rd, Kodaparamba, Kannur, Keralam 670003",
       mapUrl:
-        "https://www.google.com/maps/search/?api=1&query=Sahana+Auditorium+Melechovva+Kannur",
+        "https://www.google.com/maps/dir//NNS+Auditorium.,+Thayyil+-+Marakkarkandy+Rd,+Kodaparamba,+Kannur,+Keralam+670003/@11.8849536,75.4024448,14z/data=!4m8!4m7!1m0!1m5!1m1!1s0x3ba42327c7532bb9:0x6d56b3a4a82737c5!2m2!1d75.3896516!2d11.8576863?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
     },
   ],
   timeline: [],
