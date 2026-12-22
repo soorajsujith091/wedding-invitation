@@ -10,10 +10,10 @@ export const invitation = {
       id: "wedding",
       title: "Wedding Ceremony",
       ml: "വിവാഹം",
-      dateISO: "2027-01-31T07:00:00+05:30",
+      dateISO: "2027-01-31T06:00:00+05:30",
       dateDisplay: "31-1-2027",
       weekday: "Sunday",
-      time: "7:00 AM onwards",
+      time: "6:00 AM onwards",
       venue: "Guruvayur Temple",
       address: "Guruvayur, Kerala",
       mapUrl:

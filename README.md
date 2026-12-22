@@ -4,7 +4,7 @@ Use Node 24 and npm. Run `npm ci` then `npm run dev`. Run `npm run build` for th
 
 ## Before sharing
 
-Edit **src/data/invitation.js**. The first event drives the countdown and hero. Keep dateISO (including the IST offset), weekday, dateDisplay and time consistent. The calendar downloads use the start time only because the end times are unknown. Replace the Google Maps searches with confirmed venue links. The wedding uses 7 AM per the written brief.
+Edit **src/data/invitation.js**. The first event drives the countdown and hero. Keep dateISO (including the IST offset), weekday, dateDisplay and time consistent. The calendar downloads use the start time only because the end times are unknown. Replace the Google Maps searches with confirmed venue links. The wedding uses 6 AM IST.
 
 - Fill contact.whatsapp and contact.phone with international numbers including country code. Empty values disable the respective links. These numbers will be public.
 - Update text.en and text.ml for the invitation and labels. Event location and time strings are shared. Add objects such as `{time:'6 AM',label:'Arrival',icon:'♡'}` to timeline to show it.
